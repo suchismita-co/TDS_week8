@@ -1,0 +1,87 @@
+---
+marp: true
+theme: custom-theme
+paginate: true
+_paginate: true
+footer: "Contact: 25f1000979@ds.study.iitm.ac.in"
+---
+
+<!-- Custom Theme Definition -->
+<style>
+section {
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+h1, h2, h3 {
+  color: #0a4a97;
+}
+
+/* Page number styling */
+footer {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Custom class */
+.highlight-box {
+  padding: 20px;
+  border-radius: 10px;
+  background: #e6f0ff;
+  border-left: 6px solid #0a4a97;
+}
+</style>
+
+# Product Documentation Presentation
+### Using Marp for Maintainable Docs
+**Contact:** 25f1000979@ds.study.iitm.ac.in
+
+---
+
+# Overview
+- Fully version-controllable documentation
+- Exportable as **PDF**, **PPTX**, **HTML**
+- Custom theme + styling for consistency
+
+---
+
+# Background Image Example
+
+![bg](https://images.unsplash.com/photo-1518770660439-4636190af475)
+
+## Slide with Background
+This slide demonstrates a full‑size background image.
+
+---
+
+# Custom Styling Demo
+<div class="highlight-box">
+This text is inside a custom styled component.
+</div>
+
+---
+
+# Algorithmic Complexity
+Example of math in Marp:
+
+$$
+T(n) = 3T\left(\frac{n}{2}\right) + n^2
+$$
+
+Using Master Theorem:
+
+$$
+a = 3, \quad b = 2, \quad f(n) = n^2
+$$
+
+Therefore:
+
+$$
+T(n) = O(n^2)
+$$
+
+---
+
+# Thank You
+Contact for documentation support:
+**25f1000979@ds.study.iitm.ac.in**
